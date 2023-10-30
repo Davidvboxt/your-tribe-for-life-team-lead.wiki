@@ -1,0 +1,1 @@
+![image](https://github.com/Davidvboxt/your-tribe-for-life-team-lead/assets/112856021/b33282c1-6ada-491c-8cfc-ac7917a36379)
